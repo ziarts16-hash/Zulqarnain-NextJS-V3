@@ -23,7 +23,7 @@ import {
   Mail,
   MessageCircle,
 } from "lucide-react";
-import { contact, projects, skills, experience } from "./content";
+import { contact, projects, skills } from "./content";
 
 import archive from "./archive.json";
 const links = ["Work", "Archive", "About", "Expertise"];
@@ -736,43 +736,6 @@ function Expertise() {
     </>
   );
 }
-function Background() {
-  return (
-    <section className="wrap resume">
-      <div className="split history">
-        <h3>Experience</h3>
-        <div>
-          {experience.map(([date, role, place, body]) => (
-            <div className="job" key={date}>
-              <small>{date}</small>
-              <h4>{role}</h4>
-              <strong>{place}</strong>
-              <p>{body}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-      <div className="split history">
-        <h3>Education &amp; training</h3>
-        <div>
-          <h4>BBA · Virtual University of Pakistan</h4>
-          <p>ICS / F.Sc in Computer Science · Matriculation in Science</p>
-          <p>
-            Courses in UI/UX Design, Digital Marketing and government-certified
-            Graphic Designing.
-          </p>
-          <a
-            className="download"
-            href={asset(contact.cv)}
-            download="Zulqarnain-Imran-CV.pdf"
-          >
-            Download CV <Download />
-          </a>
-        </div>
-      </div>
-    </section>
-  );
-}
 function Contact() {
   const [method, setMethod] = useState("Email"),
     [status, setStatus] = useState(""),
@@ -971,7 +934,6 @@ export default function Page() {
         <About />
         <Expertise />
         <Lab />
-        <Background />
         <Contact />
       </main>
       <footer>

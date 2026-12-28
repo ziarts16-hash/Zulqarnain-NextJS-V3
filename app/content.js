@@ -33,26 +33,6 @@ export const skills = [
     "Google Stitch · Lovable · v0 · Bolt · Replit · AI-assisted coding",
   ],
 ];
-export const experience = [
-  [
-    "Feb 2025 — Present",
-    "UI/UX & Graphic Designer",
-    "Morosoft Technologies, Rawalpindi",
-    "Web and mobile interfaces, responsive Figma libraries, AI-assisted prototypes, branding and social campaigns.",
-  ],
-  [
-    "May 2022 — Present",
-    "Freelance Graphic & UI/UX Designer",
-    "Remote · International clients",
-    "Websites, apps, identity design and packaging for clients in the UK, India, USA, Australia, Dubai and Qatar.",
-  ],
-  [
-    "Mar 2023 — Nov 2024",
-    "Graphic Designer & Social Media Manager",
-    "Blue Hills Country Farms / Blue World City",
-    "Branding, print brochures, real estate and political campaigns, content calendars and social account management.",
-  ],
-];
 export const projects = [
   {
     title: "Remote Air Service",
