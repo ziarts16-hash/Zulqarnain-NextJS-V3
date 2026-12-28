@@ -1,0 +1,626 @@
+[
+  {
+    "title": "Jublo",
+    "category": "UI/UX",
+    "slug": "256170699/JUBLO-WEBSITE-DESIGN-UIUX-FIGMA",
+    "cover": "256170699.webp"
+  },
+  {
+    "title": "Girl Get This",
+    "category": "UI/UX",
+    "slug": "259576661/Girl-Get-This-Holiday-Skincare-E-Commerce-UIUX",
+    "cover": "259576661.webp"
+  },
+  {
+    "title": "Chalk Padel",
+    "category": "UI/UX",
+    "slug": "253358023/Website-design-development-CHALK-PADEL",
+    "cover": "253358023.webp"
+  },
+  {
+    "title": "MENA AI",
+    "category": "UI/UX",
+    "slug": "250742491/MENA-AI-WEBSITE-DESIGN",
+    "cover": "250742491.webp"
+  },
+  {
+    "title": "Mythical Creatures",
+    "category": "UI/UX",
+    "slug": "250742253/MYTHICAL-CREATURES-WEBSITE-DESIGN",
+    "cover": "250742253.webp"
+  },
+  {
+    "title": "Print Proof Lab",
+    "category": "UI/UX",
+    "slug": "252680619/Website-design-and-development-PRINT-PROOF-LAB",
+    "cover": "252680619.webp"
+  },
+  {
+    "title": "SuplemenDog",
+    "category": "UI/UX",
+    "slug": "254104315/SuplemenDog-E-commerce-Website",
+    "cover": "254104315.webp"
+  },
+  {
+    "title": "Mentra Edu",
+    "category": "UI/UX",
+    "slug": "252745699/Website-figma-design-MENTRA-EDU",
+    "cover": "252745699.webp"
+  },
+  {
+    "title": "Cleaning services",
+    "category": "UI/UX",
+    "slug": "252432387/Cleaning-services-UIUX-FIGMA",
+    "cover": "252432387.webp"
+  },
+  {
+    "title": "RIFT®",
+    "category": "UI/UX",
+    "slug": "260316547/RIFT-Streetwear-E-Commerce-UIUX-Design",
+    "cover": "260316547.webp"
+  },
+  {
+    "title": "Mélou",
+    "category": "UI/UX",
+    "slug": "260315507/Interactive-Beauty-E-Commerce-UIUX-Motion-Design",
+    "cover": "260315507.webp"
+  },
+  {
+    "title": "The Clay Society",
+    "category": "UI/UX",
+    "slug": "259992651/The-Clay-Society-Interactive-3D-Website-Redesign",
+    "cover": "259992651.webp"
+  },
+  {
+    "title": "Sovereign Air",
+    "category": "Branding",
+    "slug": "259574903/Sovereign-Air-Private-Aviation-Brand-Identity",
+    "cover": "259574903.webp"
+  },
+  {
+    "title": "Sussee Fussee",
+    "category": "Social media",
+    "slug": "257394007/SOCIAL-MEDIA-POSTS-Sussee-Fussee-(GERMAN)",
+    "cover": "257394007.webp"
+  },
+  {
+    "title": "Lounge 14",
+    "category": "Social media",
+    "slug": "256170921/Social-media-posts-for-LOUNGE-14",
+    "cover": "256170921.webp"
+  },
+  {
+    "title": "Tiger Sun",
+    "category": "Print & covers",
+    "slug": "256170417/Tiger-Sun-menu-design",
+    "cover": "256170417.webp"
+  },
+  {
+    "title": "Clean Site Removals",
+    "category": "Branding",
+    "slug": "256170247/Clean-site-removal-logo-branding",
+    "cover": "256170247.webp"
+  },
+  {
+    "title": "GreenScape",
+    "category": "Branding",
+    "slug": "254121061/GreenScape-Brand-Identity-Visual-Branding",
+    "cover": "254121061.webp"
+  },
+  {
+    "title": "Casa Mundo Verde",
+    "category": "UI/UX",
+    "slug": "254104941/CASA-MUNDO-VERDE-Stay-Coffee-Culture",
+    "cover": "254104941.webp"
+  },
+  {
+    "title": "Montessori Mentor",
+    "category": "UI/UX",
+    "slug": "252680937/Website-design-and-development-MONTESSORI-MENTOR",
+    "cover": "252680937.webp"
+  },
+  {
+    "title": "FlickNite",
+    "category": "UI/UX",
+    "slug": "250739765/FlickNite-WEBSITE-DESIGN",
+    "cover": "250739765.webp"
+  },
+  {
+    "title": "Centrelic Electric & HVAC",
+    "category": "UI/UX",
+    "slug": "250740001/CENTRELIC-ELECRTIC-HVAC-WEBSITE-DESIGN",
+    "cover": "250740001.webp"
+  },
+  {
+    "title": "Cornerstone Construction",
+    "category": "UI/UX",
+    "slug": "250736775/Cornerstone-construction-website-design",
+    "cover": "250736775.webp"
+  },
+  {
+    "title": "Hunington Real Estate",
+    "category": "UI/UX",
+    "slug": "250737183/Hunington-REAL-ESTATE-WEB-DESIGN",
+    "cover": "250737183.webp"
+  },
+  {
+    "title": "Imperial Energy",
+    "category": "UI/UX",
+    "slug": "250737475/IMPERIAL-ENERGY-HVAC-website-design",
+    "cover": "250737475.webp"
+  },
+  {
+    "title": "Rhythm of the Night",
+    "category": "UI/UX",
+    "slug": "250735881/RHYTHM-OF-THE-NIGHT-MUSIC-ALBUM-WEBSITE-DESIGN",
+    "cover": "250735881.webp"
+  },
+  {
+    "title": "Lounge 14 · Menu",
+    "category": "Print & covers",
+    "slug": "243189293/menu-design-for-lounge14-bar-and-grill",
+    "cover": "243189293.webp"
+  },
+  {
+    "title": "It’s Almost Time",
+    "category": "Social media",
+    "slug": "242311349/social-media-posts",
+    "cover": "242311349.webp"
+  },
+  {
+    "title": "Mobile shop",
+    "category": "Social media",
+    "slug": "239447201/Social-media-designs-for-mobile-shop",
+    "cover": "239447201.webp"
+  },
+  {
+    "title": "Radarspots",
+    "category": "Social media",
+    "slug": "236229047/Social-media-posts-radarspots",
+    "cover": "236229047.webp"
+  },
+  {
+    "title": "Digital solutions",
+    "category": "UI/UX",
+    "slug": "231192801/digital-solutions-website-design",
+    "cover": "231192801.webp"
+  },
+  {
+    "title": "Website UI design",
+    "category": "UI/UX",
+    "slug": "230306295/WEBSITE-UI-DESIGN-(FIGMA)",
+    "cover": "230306295.webp"
+  },
+  {
+    "title": "Morosoft · Social campaign",
+    "category": "Social media",
+    "slug": "228509751/SOCIAL-MEDIA-CREATIVES-FOR-MOROSOFT-TECHNOLOGIES",
+    "cover": "228509751.webp"
+  },
+  {
+    "title": "Morosoft · Carousels",
+    "category": "Social media",
+    "slug": "228480213/carousel-post-designs-for-morosoft-technologies",
+    "cover": "228480213.webp"
+  },
+  {
+    "title": "Morosoft · Brand guidelines",
+    "category": "Branding",
+    "slug": "228429413/BRANDING-GUIDELINES-FOR-MOROSOFT-TECHNOLOGIES",
+    "cover": "228429413.webp"
+  },
+  {
+    "title": "Landing pages",
+    "category": "UI/UX",
+    "slug": "227968845/landing-page-designs",
+    "cover": "227968845.webp"
+  },
+  {
+    "title": "Branding & packaging",
+    "category": "Branding",
+    "slug": "216956089/Branding-and-Packaging",
+    "cover": "216956089.webp"
+  },
+  {
+    "title": "Urdu campaigns",
+    "category": "Social media",
+    "slug": "209636261/social-media-designs-urdu",
+    "cover": "209636261.webp"
+  },
+  {
+    "title": "Social media collection",
+    "category": "Social media",
+    "slug": "209634139/Social-Media-designs",
+    "cover": "209634139.webp"
+  },
+  {
+    "title": "Seika",
+    "category": "Branding",
+    "slug": "206278971/LOGO",
+    "cover": "206278971.webp"
+  },
+  {
+    "title": "Monday motivation",
+    "category": "Social media",
+    "slug": "205952227/monday-motivation",
+    "cover": "205952227.webp"
+  },
+  {
+    "title": "Jumma Mubarak",
+    "category": "Social media",
+    "slug": "204714907/Jumma-Mubarak-post",
+    "cover": "204714907.webp"
+  },
+  {
+    "title": "Urdu social campaign",
+    "category": "Social media",
+    "slug": "204567737/urdu-social-media-post",
+    "cover": "204567737.webp"
+  },
+  {
+    "title": "Real estate · Urdu",
+    "category": "Social media",
+    "slug": "204567507/real-estate-urdu-post-design",
+    "cover": "204567507.webp"
+  },
+  {
+    "title": "Real estate · Phase 2",
+    "category": "Social media",
+    "slug": "204567327/Real-estate-post-design-2",
+    "cover": "204567327.webp"
+  },
+  {
+    "title": "Real estate · Phase 1",
+    "category": "Social media",
+    "slug": "204567201/social-media-realestate-1",
+    "cover": "204567201.webp"
+  },
+  {
+    "title": "Real estate campaign",
+    "category": "Social media",
+    "slug": "202751455/real-estate-social-media-post",
+    "cover": "202751455.webp"
+  },
+  {
+    "title": "Motivation · Climb",
+    "category": "Social media",
+    "slug": "202751323/motivational-social-media-post",
+    "cover": "202751323.webp"
+  },
+  {
+    "title": "Motivation · Balance",
+    "category": "Social media",
+    "slug": "202732861/Motivational-post",
+    "cover": "202732861.webp"
+  },
+  {
+    "title": "Muharram",
+    "category": "Social media",
+    "slug": "202732677/Muharram-post",
+    "cover": "202732677.webp"
+  },
+  {
+    "title": "Eid ul Adha",
+    "category": "Social media",
+    "slug": "202611563/eid-ul-adha-post",
+    "cover": "202611563.webp"
+  },
+  {
+    "title": "Hajj",
+    "category": "Social media",
+    "slug": "202611489/hajj-social-media-post",
+    "cover": "202611489.webp"
+  },
+  {
+    "title": "Real estate · Properties",
+    "category": "Social media",
+    "slug": "202611095/real-estate-post",
+    "cover": "202611095.webp"
+  },
+  {
+    "title": "Real estate · Investment",
+    "category": "Social media",
+    "slug": "202610955/Real-estate-posts",
+    "cover": "202610955.webp"
+  },
+  {
+    "title": "Jumma Mubarak · Calligraphy",
+    "category": "Social media",
+    "slug": "202610805/jumma-mubarak-social-media-post",
+    "cover": "202610805.webp"
+  },
+  {
+    "title": "Real estate · Community",
+    "category": "Social media",
+    "slug": "202610645/real-estate-posts",
+    "cover": "202610645.webp"
+  },
+  {
+    "title": "Brochure portfolio",
+    "category": "Print & covers",
+    "slug": "176452715/Brochures-design-PORTFOLIO",
+    "cover": "176452715.webp"
+  },
+  {
+    "title": "Poster mockups",
+    "category": "Print & covers",
+    "slug": "175156559/posters-mockup-designs",
+    "cover": "175156559.webp"
+  },
+  {
+    "title": "Bean Bliss",
+    "category": "Branding",
+    "slug": "174903887/Bean-bliss-logo-",
+    "cover": "174903887.webp"
+  },
+  {
+    "title": "Poster studies · Vol. 2",
+    "category": "Print & covers",
+    "slug": "174859417/poster-design-sample-vol-2",
+    "cover": "174859417.webp"
+  },
+  {
+    "title": "Poster studies · Vol. 1",
+    "category": "Print & covers",
+    "slug": "174053789/poster-design-samples-vol-1",
+    "cover": "174053789.webp"
+  },
+  {
+    "title": "Logo concepts",
+    "category": "Branding",
+    "slug": "173237839/logo-designs-concepts",
+    "cover": "173237839.webp"
+  },
+  {
+    "title": "Adorn Accessories",
+    "category": "Branding",
+    "slug": "173237419/adorn-accessories-logo-design",
+    "cover": null
+  },
+  {
+    "title": "Mari",
+    "category": "Branding",
+    "slug": "173237231/mari-logo-design",
+    "cover": "173237231.webp"
+  },
+  {
+    "title": "M & M",
+    "category": "Branding",
+    "slug": "173237073/m-m-logo-design",
+    "cover": "173237073.webp"
+  },
+  {
+    "title": "Mapella",
+    "category": "Branding",
+    "slug": "173073271/Mapella-logo-design-project",
+    "cover": "173073271.webp"
+  },
+  {
+    "title": "Hot and Spicy",
+    "category": "Branding",
+    "slug": "172944399/logo-for-hot-and-spicy",
+    "cover": "172944399.webp"
+  },
+  {
+    "title": "Logo redesigns",
+    "category": "Branding",
+    "slug": "172944181/logos-redesign-",
+    "cover": "172944181.webp"
+  },
+  {
+    "title": "Stride",
+    "category": "Branding",
+    "slug": "171388011/Stride-Logo-Branding",
+    "cover": "171388011.webp"
+  },
+  {
+    "title": "Dark Flavor Coffee",
+    "category": "Branding",
+    "slug": "171058315/DARK-FLAVOR-COFFEE-BRANDING",
+    "cover": "171058315.webp"
+  },
+  {
+    "title": "Retro poster",
+    "category": "Print & covers",
+    "slug": "169948893/retro-poster-design",
+    "cover": "169948893.webp"
+  },
+  {
+    "title": "Fashion campaign",
+    "category": "Social media",
+    "slug": "169729189/social-media-post-design",
+    "cover": "169729189.webp"
+  },
+  {
+    "title": "Album covers",
+    "category": "Print & covers",
+    "slug": "169729013/music-album-cover-art",
+    "cover": "169729013.webp"
+  },
+  {
+    "title": "Logo collection",
+    "category": "Branding",
+    "slug": "169728237/different-logo-designs",
+    "cover": "169728237.webp"
+  },
+  {
+    "title": "Arrows Academy",
+    "category": "Branding",
+    "slug": "169381037/mascot-logo-for-ARROWS-ACADEMY",
+    "cover": "169381037.webp"
+  },
+  {
+    "title": "Fabric Fuse",
+    "category": "Branding",
+    "slug": "167850501/fabric-fuse-concept-logo-design",
+    "cover": "167850501.webp"
+  },
+  {
+    "title": "Photo editing",
+    "category": "Illustration & art",
+    "slug": "167682393/photo-editing",
+    "cover": "167682393.webp"
+  },
+  {
+    "title": "Business cards",
+    "category": "Print & covers",
+    "slug": "167469523/business-cards-designs",
+    "cover": "167469523.webp"
+  },
+  {
+    "title": "Podcast covers",
+    "category": "Print & covers",
+    "slug": "167388533/podcast-cover-designs",
+    "cover": "167388533.webp"
+  },
+  {
+    "title": "Cover art",
+    "category": "Print & covers",
+    "slug": "166991725/cover-art-design",
+    "cover": "166991725.webp"
+  },
+  {
+    "title": "Beauty campaign",
+    "category": "Social media",
+    "slug": "166569607/social-media-post-design",
+    "cover": "166569607.webp"
+  },
+  {
+    "title": "Poster study",
+    "category": "Print & covers",
+    "slug": "165929297/poster-design-idea",
+    "cover": "165929297.webp"
+  },
+  {
+    "title": "Awesome Fonts",
+    "category": "Branding",
+    "slug": "165206521/awesome-fonts-logo",
+    "cover": "165206521.webp"
+  },
+  {
+    "title": "Abstract art",
+    "category": "Illustration & art",
+    "slug": "165054817/abstract-art-",
+    "cover": "165054817.webp"
+  },
+  {
+    "title": "Fashion illustration",
+    "category": "Illustration & art",
+    "slug": "164674519/fashion-illustration",
+    "cover": "164674519.webp"
+  },
+  {
+    "title": "Poster design",
+    "category": "Print & covers",
+    "slug": "164674417/poster-design",
+    "cover": "164674417.webp"
+  },
+  {
+    "title": "Elytra",
+    "category": "Branding",
+    "slug": "164232259/elytra-logo",
+    "cover": "164232259.webp"
+  },
+  {
+    "title": "Links Internationals",
+    "category": "Branding",
+    "slug": "164020489/links-internationals-logo",
+    "cover": "164020489.webp"
+  },
+  {
+    "title": "Angry Radio",
+    "category": "Illustration & art",
+    "slug": "163380203/angry-radio-character",
+    "cover": "163380203.webp"
+  },
+  {
+    "title": "ML",
+    "category": "Branding",
+    "slug": "163232821/ML-logo-concept",
+    "cover": "163232821.webp"
+  },
+  {
+    "title": "S6",
+    "category": "Branding",
+    "slug": "162979097/s6-logo",
+    "cover": "162979097.webp"
+  },
+  {
+    "title": "Box Head Man",
+    "category": "Illustration & art",
+    "slug": "162611789/box-Head-man",
+    "cover": "162611789.webp"
+  },
+  {
+    "title": "EVA",
+    "category": "Branding",
+    "slug": "162449401/EVA-logo-concept",
+    "cover": "162449401.webp"
+  },
+  {
+    "title": "People",
+    "category": "Illustration & art",
+    "slug": "162347869/illustration-of-random-peoples-",
+    "cover": "162347869.webp"
+  },
+  {
+    "title": "Business card",
+    "category": "Print & covers",
+    "slug": "161853765/business-card",
+    "cover": "161853765.webp"
+  },
+  {
+    "title": "Girl on a bicycle",
+    "category": "Illustration & art",
+    "slug": "161523607/girl-on-a-bicycle-illustration-on-adobe-illustrator",
+    "cover": "161523607.webp"
+  },
+  {
+    "title": "MG",
+    "category": "Branding",
+    "slug": "161523241/logo-concept-MG-on-adobe-illustrator",
+    "cover": "161523241.webp"
+  },
+  {
+    "title": "HG",
+    "category": "Branding",
+    "slug": "161337771/HG-logo-work-on-adobe-illustrator",
+    "cover": "161337771.webp"
+  },
+  {
+    "title": "Logo studies",
+    "category": "Branding",
+    "slug": "161152205/logo-concepts",
+    "cover": "161152205.webp"
+  },
+  {
+    "title": "Illustrations",
+    "category": "Illustration & art",
+    "slug": "161022863/illustrations",
+    "cover": null
+  },
+  {
+    "title": "Spotify UI/UX",
+    "category": "UI/UX",
+    "slug": "160792347/Spotify-uiux",
+    "cover": "160792347.webp"
+  },
+  {
+    "title": "Logos",
+    "category": "Branding",
+    "slug": "160791757/logos",
+    "cover": "160791757.webp"
+  },
+  {
+    "title": "Night landscape",
+    "category": "Illustration & art",
+    "slug": "160791537/illustration",
+    "cover": "160791537.webp"
+  },
+  {
+    "title": "Vector illustration",
+    "category": "Illustration & art",
+    "slug": "160358211/my-vector-illustration",
+    "cover": "160358211.webp"
+  }
+]
