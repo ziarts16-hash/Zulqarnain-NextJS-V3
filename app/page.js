@@ -379,9 +379,11 @@ function Case({ entry, close, next }) {
           <h2 id="project-title">{entry.title}</h2>
           <h3>{entry.brief}</h3>
           <p>{entry.body}</p>
-          <a className="button primary" href={entry.link} {...external}>
-            Visit live site <ArrowUpRight />
-          </a>
+          {entry.link && (
+            <a className="button primary" href={entry.link} {...external}>
+              Visit live site <ArrowUpRight />
+            </a>
+          )}
         </div>
         <div className="gallery">
           {entry.art.map(([file, caption]) => (

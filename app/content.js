@@ -71,12 +71,15 @@ export const projects = [
     category: "Product UX",
     scope: "Operations portal",
     cover: "portal.webp",
-    link: "https://teez1-8ef3c.web.app/#/",
     discipline: "Dashboard UX · Design system",
     brief: "One workspace for day-to-day store operations.",
     body: "I designed the portal UX, dashboards and shared design system for a restaurant and retail platform. The screens bring sales data and delivery records together so teams can follow an order and review performance without switching tools.",
     art: [
       ["portal.webp", "The public entry screen to the Teez1 operations portal"],
+      ["teez-overview.png", "Teez1 order overview"],
+      ["teez-overview-filter.png", "Teez1 order overview with date filters"],
+      ["teez-finance.png", "Teez1 finance and settlement overview"],
+      ["teez-actions.png", "Teez1 order actions"],
     ],
   },
   {
